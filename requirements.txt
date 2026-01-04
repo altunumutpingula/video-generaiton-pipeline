@@ -1,0 +1,15 @@
+# Google ADK and Gemini
+google-adk>=1.0.0
+google-genai>=0.5.0
+
+# Video Generation
+manim>=0.19.0
+moviepy>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pillow>=10.0.0
+pydantic>=2.0.0
+
+# Development
+pytest>=7.0.0
